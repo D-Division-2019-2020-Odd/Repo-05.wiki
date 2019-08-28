@@ -25,3 +25,21 @@ Modeling (FDM) from Stratasys, Inc., Layered Object Manufacturing (LOM) from
 Helisys, Inc., and Selective Laser Sintering (SLS) from DTM Corp. These systems all 
 build in layers, each on top of the previous, to create the finished part; hence the term 
 layered manufacturing.
+
+**Loading and Unloading Machine Features**
+1. high efficiency: This industrial robot can improve production efficiency, we must control tact. In addition to a fixed production cycle time can not be increased, the automatic loading and unloading to replace the manual, so that you can control the tempo well, to avoid the influence due to human factors of tact generated, greatly improving production efficiency.
+ 
+2. process modification flexible: Industrial robot arm can modify the program and the gripper clamp, rapid changes in the production process, debugging speed, eliminating the need for employees but also for the training time, can be quickly put into production.
+ 
+3. to improve the quality of the workpiece Appearances: robot automated production lines, from feeding, clamping, cutting entirely by robots, to reduce intermediate links, part quality is greatly improved, especially more beautiful surface.
+
+**Loading and Unloading Machine Benifits:**
+1. Increased productivity. Robots increase machine production by up to 20% over traditional methods.
+ 
+2. Perform secondary operations. For longer machining times robot can perform deburring or guaging of finished parts.
+ 
+3. Improved Ergonomics. Robot can eliminate workman's compensation and operator safety issues with moving heavy parts.
+ 
+4. Increased Quality. Built-in vision can 100% inspect.
+ 
+5. Robot repeatability assures placement in chuck.
