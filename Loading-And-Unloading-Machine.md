@@ -43,3 +43,10 @@ layered manufacturing.
 4. Increased Quality. Built-in vision can 100% inspect.
  
 5. Robot repeatability assures placement in chuck.
+
+
+The Hydraulic Loading And Unloading machine can be prepared using plastic syringes,plastic tubing,various wood scraps,bolts,screws,nuts,washers and other approved materials.
+About machine visit https://www.teachengineering.org/activities/view/wpi_hydraulic_arm_challange
+
+To see about working of Loading And Unloading machine visit https://youtu.be/FDmBGgayyUE
+ 
