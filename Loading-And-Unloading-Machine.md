@@ -35,7 +35,7 @@ layered manufacturing.
 
 **3.ULTRA:Robotic truck loading and unloading:**Advanced automation reaches shipping docks It combines a robotic arm, custom end of arm tool,vision system and articulating conveyors to quickly handle cases inside shipping truck.This eliminates the need for a person to work inside a dark,cramped trailer,improving overall ergonomics and workplace safety
 
-**4.Truck loading conveyor:**The truck loading conveyor is useful for simple tasks like like loading trucks and taking it to the first floor or plainly to move the material to any places where material needs to be moved rapidly and efficently
+**4.Truck loading conveyor:**The truck loading conveyor is useful for simple tasks like like loading trucks and taking it to the first floor or plainly to move the material to any places where material needs to be moved rapidly and efficiently.
 
 **Loading and Unloading Machine Features**
 1. high efficiency: This industrial robot can improve production efficiency, we must control tact. In addition to a fixed production cycle time can not be increased, the automatic loading and unloading to replace the manual, so that you can control the tempo well, to avoid the influence due to human factors of tact generated, greatly improving production efficiency.
@@ -44,7 +44,7 @@ layered manufacturing.
  
 3. to improve the quality of the workpiece Appearances: robot automated production lines, from feeding, clamping, cutting entirely by robots, to reduce intermediate links, part quality is greatly improved, especially more beautiful surface.
 
-**Loading and Unloading Machine Benifits:**
+**Loading and Unloading Machine Benefits:**
 1. Increased productivity. Robots increase machine production by up to 20% over traditional methods.
  
 2. Perform secondary operations. For longer machining times robot can perform deburring or guaging of finished parts.
