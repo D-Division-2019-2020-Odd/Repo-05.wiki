@@ -21,7 +21,7 @@
  |-|-|
 |01|Portable|
 |02|Automatic|
-|03|State|
+|03|Size|
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
