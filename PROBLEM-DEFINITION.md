@@ -38,7 +38,7 @@
 2.SIZE
 3.COST
 
-**Problem Defination version 1.1**
+**Problem Definition version 1.1**
 
 one of the warehouses in your town likes to go for automation of loading and unloading of goods.You have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.The machine should be portable.The machine should be completely automatic.And the machine should cover the area around 3ft.
 
@@ -48,27 +48,22 @@ one of the warehouses in your town likes to go for automation of loading and unl
 **Identify constraints**
 
 1.Size of the machine
-2.Maximun weight that can lift
+2.Maximum weight that can lift
 3.Chargeable or directly from electricity or battery
 4.Cost of the machine
 
-**Problem defination version 1.2**
+**Problem definition version 1.2**
 
 One of the warehouses in your town likes to go for automation of loading and unloading of goods.If you have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirements.The size of the machine should not exceed more than 20 to 30 cms .The machine should be able to lift the maximum weight of 15 to 20 grams.The machine must be operated using batteries.The cost of the machine should not be more than Rs.4000.
 
 
-
-
-
-
-
 **1.3 Establish Functions**
 
-1.Recognising the materials
-2.Recognising the vehicles automatically
+1.Recognizing the materials
+2.Recognizing the vehicles automatically
 3.Able to give signal
 
-**Problem defination 1.3**
+**Problem definition 1.3**
 
 
 
