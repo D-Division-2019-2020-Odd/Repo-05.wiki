@@ -37,6 +37,7 @@ layered manufacturing.
 
 **4.Truck loading conveyor:**The truck loading conveyor is useful for simple tasks like like loading trucks and taking it to the first floor or plainly to move the material to any places where material needs to be moved rapidly and efficiently.
 
+
 **Loading and Unloading Machine Features**
 1. high efficiency: This industrial robot can improve production efficiency, we must control tact. In addition to a fixed production cycle time can not be increased, the automatic loading and unloading to replace the manual, so that you can control the tempo well, to avoid the influence due to human factors of tact generated, greatly improving production efficiency.
  
@@ -57,7 +58,7 @@ layered manufacturing.
 
 
 The Hydraulic Loading And Unloading machine can be prepared using plastic syringes,plastic tubing,various wood scraps,bolts,screws,nuts,washers and other approved materials.
-About machine visit https://www.teachengineering.org/activities/view/wpi_hydraulic_arm_challange
+
 
 To see about working of Loading And Unloading machine visit [WORKING ](https://youtu.be/FDmBGgayyUE)
 
@@ -163,7 +164,7 @@ ICA’s solutions ensure that trucks are back on the road in a timely fashion, i
 our plan
 
 COMPONENTS NEEDED FOR PROJECT:
-1.DC MOTORS 2.MOTOR REVERSING DEVICES AND CIRCUITS 3.SENSORS 4.LED LIGHTS 5.SYRINGES 6.SMALL CYLINDRICAL TUBES 7.WIRES 8.PLYWOOD
+1.DC MOTORS  2.MOTOR REVERSING DEVICES AND CIRCUITS   3.SENSORS    4.LED LIGHTS   5.SYRINGES  6.SMALL CYLINDRICAL TUBES 7.WIRES  8.PLYWOOD
 
 This project can help as a solution for many industrial and manufacturing companies in the world.Always loading and unloading is one of important and crucial aspects in manufacturing processes. our idea is to decrease the man power that is required in this job which would also decrease the time consumed for the over all process.There are many solutions to his problem but these all are too expensive and requires a lot of time to build the planned system.These idea raised in me when i saw the escalators in malls.Our idea is that if we use motors to rotate a set of glass tubes and keep keep a product on it the product would immediately be transferred from one place to another .And these would be quite economical when compared to other mechanisms to solve the problem.Surely this would satisfy there needs.
 
