@@ -39,6 +39,7 @@ layered manufacturing.
 ![](https://live.staticflickr.com/8012/7651154586_891ae75f68_b.jpg)
 
 **4.Truck loading conveyor:**The truck loading conveyor is useful for simple tasks like like loading trucks and taking it to the first floor or plainly to move the material to any places where material needs to be moved rapidly and efficiently.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw4wJCmwGctgYb1fKS6VXBG6imARWz-kHwEUHYFAaP6s2V5naG)
 
 
 **Loading and Unloading Machine Features**
