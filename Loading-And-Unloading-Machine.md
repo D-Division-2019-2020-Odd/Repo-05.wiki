@@ -134,6 +134,15 @@ Whether it’s automated dock loading or unloading, in-truck floor track systems
 Our aim to is to understand our client’s requirements and respond to their specific needs. We work very closely with all our clients to achieve this. Our speciality is our capability to deliver a total turnkey solution.
 
 ICA Chief Operating Officer, Bruce Granger Dock Loading and Unloading A dock is utilised for the quick and efficient loading or unloading of product to or from the production warehouse facility through to truck, trailer or container. ICA’s materials handling solutions can load or unload trucks, trailers or containers automatically by using conveyors, rollers, skates, docks and drives. When the trailer is positioned at the dock, the entire load is loaded or unloaded automatically.
+COMPANIES VIEW ABOUT THIS:
+We have been stacking and lifting goods reliably for decades, all over the world. The COMPANY range is comprised of more than 600 varieties of forklift and other industrial trucks. We have the right product to suit any application. And if you have any special requirements, we can provide you with custom stacking and lifting equipment made to order. Our powerful forklift trucks are equipped with the perfect drive types for your needs – be it diesel/LPG, electric or manual sackers. These allow you to raise loads weighing between one and nine tons.
 
+As a further superlative, our special reach truck can lift your goods to a height of up to 12 meters. Your operating costs on the other hand, will go in the other direction, with savings of up to 20 percent achievable in the long term. Our high rack sackers are designed specifically for combined operation in guided narrow aisles and freely accessible wide aisles. And with our order pickers, you can easily increase your throughput performance.
+
+It goes without saying that our trucks are also available as automated guided vehicles (Ag Vs), which automatically raise the efficiency of your commodity flows. You can choose to enhance them with high-tech equipment such as R F ID scanners and they communicate automatically with our Warehouse Management System (w m s).
+
+Stacking and lifting: High tech for your safety When it comes to stacking and lifting with our trucks, we attribute the highest levels of importance to your safety. This applies as much to our automated guided vehicles, which lift and stack goods without operators, as it does to our conventional forklift trucks. Numerous safety and assistance systems help the driver to recognize critical situations in advance and reduce the risk of accidents and incorrect operation.
+
+These are supplemented with a range of functions such as the reversing camera with personnel detection and numerous digital solutions. With regard to load protection and stability, special assistance systems further support the "safety first" motto. For specific sectors, such as the chemical and pharmaceutical industries, our lifting and stacking specialists can even be supplied with explosion protection. This ensures that you can always stack and lift safely – all the while enjoying maximum power and cost efficiency
 
  
