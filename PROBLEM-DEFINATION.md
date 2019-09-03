@@ -1,9 +1,9 @@
 |QUESTIONS|ANSWER|OBJECTIVE/FUNCTIONS/CONSTRAINT|
 |-|-|-|
 |What is the size of the machine|About 20 to 30cm|C|
-|It should be Automatic or what|Yes,Automatic|O|
-|Whether the machine should recognise the materials|Yes,it should recognise|F|
-|it should recognise the arrival of the vehicle automatically|Yes|F|
+|It should be Automatic or not|Yes,Automatic|O|
+|Whether the machine should recognize the materials|Yes,it should recognize|F|
+|it should recognize the arrival of the vehicle automatically|Yes|F|
 |The maximum weight the machine can lift |15 to 20 gram|C|
 |After the completion,should it able to give the signal|Yes,it should give the signal|F|
 |How much distance the machine should cover|Around 3ft|O|
