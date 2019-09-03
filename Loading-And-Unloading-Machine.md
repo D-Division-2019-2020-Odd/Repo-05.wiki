@@ -60,10 +60,7 @@ layered manufacturing.
 The Hydraulic Loading And Unloading machine can be prepared using plastic syringes,plastic tubing,various wood scraps,bolts,screws,nuts,washers and other approved materials.
 About machine visit https://www.teachengineering.org/activities/view/wpi_hydraulic_arm_challange
 
-To see about working of Loading And Unloading machine visit https://youtu.be/FDmBGgayyUE
-
-12345rakshit edited this page 5 days ago · 1 revision
-https://www.jungheinrich.in/your-solutions/applications/loading-unloading
+To see about working of Loading And Unloading machine visit [WORKING ](https://youtu.be/FDmBGgayyUE)
 
 Dock Loading & Unloading Solutions ICA improves your logistics and supply chain by streamlining loading and unloading. Whether it is automated dock loading, in-truck floor track systems or dispensing with forklift traffic, ICA has the expertise and experience. Using ICA’s skilled in-house manufacturing, testing and commissioning, an entire handling system can be fully integrated to provide a smooth and profitable logistics system.
 
@@ -144,8 +141,7 @@ It goes without saying that our trucks are also available as automated guided ve
 Stacking and lifting: High tech for your safety When it comes to stacking and lifting with our trucks, we attribute the highest levels of importance to your safety. This applies as much to our automated guided vehicles, which lift and stack goods without operators, as it does to our conventional forklift trucks. Numerous safety and assistance systems help the driver to recognize critical situations in advance and reduce the risk of accidents and incorrect operation.
 
 These are supplemented with a range of functions such as the reversing camera with personnel detection and numerous digital solutions. With regard to load protection and stability, special assistance systems further support the "safety first" motto. For specific sectors, such as the chemical and pharmaceutical industries, our lifting and stacking specialists can even be supplied with explosion protection. This ensures that you can always stack and lift safely – all the while enjoying maximum power and cost efficiency
-12345rakshit edited this page 5 days ago · 1 revision
-https://icaust.com.au/
+
 
 85% time saving in pallet loading The speed of ICA’s dock loading and unloading systems means that trucks are not idling for between 20-40 minutes at each end.
 
@@ -165,3 +161,9 @@ Forklifts are dangerous, and by eliminating the need for a fleet of forklifts in
 The high frequency of warehouse deliveries in today’s fast paced global economy mean that ongoing demurrage charges are significant.
 
 ICA’s solutions ensure that trucks are back on the road in a timely fashion, improving operational efficiency, and reducing the total number required in the fleet.
+
+REFERENCES:
+ https://www.teachengineering.org/activities/view/wpi_hydraulic_arm_challange
+https://icaust.com.au/
+https://www.jungheinrich.in/your-solutions/applications/loading-unloading
+https://www.teachengineering.org/activities/view/wpi_hydraulic_arm_challange
