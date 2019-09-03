@@ -21,10 +21,9 @@
  |-|-|
 |01|Portable|
 |02|Automatic|
-|03|Size|
-|04|The area that machine should cover|
+|03|The area that machine should cover|
 
-one of the warehouses in your town likes to go for automation of loading and unloading of goods.You have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.The machine should be portable.The machine should be completely automatic.
+one of the warehouses in your town likes to go for automation of loading and unloading of goods.You have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.The machine should be portable.The machine should be completely automatic.And the machine should cover the area around 3ft. 
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
