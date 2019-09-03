@@ -35,8 +35,10 @@
 **RANKINGS :**
 
 1.AUTOMATIC
+
 2.SIZE
-3.COST
+
+3.AREA COVERED
 
 **Problem Definition version 1.1**
 
