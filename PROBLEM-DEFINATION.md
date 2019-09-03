@@ -16,7 +16,7 @@
 |It should be stationary or mobile|mobile|O|
 
 1.1 IDENTIFYING CLIENTS OBJECTIVES:
-|SL NO|OBJECTIVES|
+|SLNO|OBJECTIVES|
 |-|-|
 |01|PORTABLE|
 |02|AUTOMATIC|
