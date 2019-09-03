@@ -169,7 +169,16 @@ our plan
 
 COMPONENTS NEEDED FOR PROJECT:
 1.DC MOTORS
-  2.MOTOR REVERSING DEVICES AND CIRCUITS   3.SENSORS    4.LED LIGHTS   5.SYRINGES  6.SMALL CYLINDRICAL TUBES 7.WIRES  8.PLYWOOD
+![Ex:](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+  2.MOTOR REVERSING DEVICES AND CIRCUITS 
+![Ex:](https://upload.wikimedia.org/wikipedia/commons/8/81/Hbridge_motor_drive.jpg)
+  3.SENSORS 
+![re](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjh_Oi1Zlj6j_7Z6BeHdO7GsU2i9ZeiInPyt7jdiahMSZsfHke)
+   4.LED LIGHTS 
+![Ex](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJD8EuvrSU_Xwt_aL3PFsnlMI3hCcSDOc7s9-hrJqtUm-yvSKW)
+  5.SYRINGES
+
+  6.SMALL CYLINDRICAL TUBES 7.WIRES  8.PLYWOOD
 
 This project can help as a solution for many industrial and manufacturing companies in the world.Always loading and unloading is one of important and crucial aspects in manufacturing processes. our idea is to decrease the man power that is required in this job which would also decrease the time consumed for the over all process.There are many solutions to his problem but these all are too expensive and requires a lot of time to build the planned system.These idea raised in me when i saw the escalators in malls.Our idea is that if we use motors to rotate a set of glass tubes and keep keep a product on it the product would immediately be transferred from one place to another .And these would be quite economical when compared to other mechanisms to solve the problem.Surely this would satisfy there needs.
 
