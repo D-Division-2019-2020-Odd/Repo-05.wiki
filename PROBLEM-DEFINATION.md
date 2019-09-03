@@ -18,3 +18,8 @@
 ||it should be user friendly|O|
 |It should be stationary or mobile|mobile|O|
 ||It should give the final receipt that contains all the informations,like the quantity it unloaded or loaded|F|
+
+
+**Problem Defination**
+
+one of the warehouses in your town likes to go foe autumation of loading and unloading goods. You have to design a machine that detects when a goods vehicle is parked and loads and unloads the goods as per the requirement.
