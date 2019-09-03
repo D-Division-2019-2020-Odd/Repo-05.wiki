@@ -170,12 +170,16 @@ our plan
 COMPONENTS NEEDED FOR PROJECT:
 1.DC MOTORS
 ![Ex:](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+
   2.MOTOR REVERSING DEVICES AND CIRCUITS 
 ![Ex:](https://upload.wikimedia.org/wikipedia/commons/8/81/Hbridge_motor_drive.jpg)
+
   3.SENSORS 
 ![re](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjh_Oi1Zlj6j_7Z6BeHdO7GsU2i9ZeiInPyt7jdiahMSZsfHke)
+
    4.LED LIGHTS 
 ![Ex](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJD8EuvrSU_Xwt_aL3PFsnlMI3hCcSDOc7s9-hrJqtUm-yvSKW)
+
   5.SYRINGES
 ![ex](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDTndbGGa5qcY0s30O611fbNyiM73sAX-JUofYjxy-6YcEJV2vBA)
   
