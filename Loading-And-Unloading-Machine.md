@@ -160,4 +160,8 @@ ICA’s solutions have a user-friendly operating system, and improve time manage
 
 As an alternative, investment in capital infrastructure that replaces the need for a fleet of forklifts requires less maintenance and costs significantly less to operate. It also has a considerably longer lifespan than a forklift fleet and return on investment will be greater.
 
-Forklifts are dangerous, and by eliminating the need for a fleet of forklifts increases workplace safety exponentially. No forklifts = No accidents.
+Forklifts are dangerous, and by eliminating the need for a fleet of forklifts increases workplace safety exponentially. No forklifts = No accidents.No demurrage charges Demurrage charges are incurred when warehouse operators overstay the length of time allocated by a supplier to unload a container delivery.
+
+The high frequency of warehouse deliveries in today’s fast paced global economy mean that ongoing demurrage charges are significant.
+
+ICA’s solutions ensure that trucks are back on the road in a timely fashion, improving operational efficiency, and reducing the total number required in the fleet.
