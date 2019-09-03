@@ -35,7 +35,8 @@ layered manufacturing.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8VQMYoSzwmt_c-cWb0556Y5km0_jhMQPfm2l6wlMMsPTOa78j)
 
-**3.ULTRA:Robotic truck loading and unloading:**Advanced automation reaches shipping docks It combines a robotic arm, custom end of arm tool,vision system and articulating conveyors to quickly handle cases inside shipping truck.This eliminates the need for a person to work inside a dark,cramped trailer,improving overall ergonomics and workplace safety
+**3.ULTRA:Robotic truck loading and unloading:**Advanced automation reaches shipping docks It combines a robotic arm, custom end of arm tool,vision system and articulating conveyors to quickly handle cases inside shipping truck.This eliminates the need for a person to work inside a dark,cramped trailer,improving overall ergonomics and workplace safety.
+![](https://live.staticflickr.com/8012/7651154586_891ae75f68_b.jpg)
 
 **4.Truck loading conveyor:**The truck loading conveyor is useful for simple tasks like like loading trucks and taking it to the first floor or plainly to move the material to any places where material needs to be moved rapidly and efficiently.
 
