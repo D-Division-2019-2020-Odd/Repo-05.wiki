@@ -1,3 +1,7 @@
+1.DESIGNERS:
+2.CLIENTS:
+3.USERS:
+
 |QUESTIONS|ANSWER|OBJECTIVE/FUNCTIONS/CONSTRAINT|
 |-|-|-|
 |What is the size of the machine|About 20 to 30cm|C|
@@ -10,6 +14,31 @@
 |Should it be chargeable or operated directly from electricity or battery|Operated from batteries|C|
 |The maximum cost of machine|About 3500|C|
 |It should be stationary or mobile|mobile|O|
+
+1.1 IDENTIFYING CLIENTS OBJECTIVES:
+|SL NO|OBJECTIVES|
+|-|-|-|
+|01|PORTABLE|
+|02|AUTOMATIC|
+|03|STATE|
+
+|04|COST MANAGEMENT|
+
+PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
+|OBJECTIVES|PORTABLE|AUTOMATIC|SIZE|COST|TOTAL|
+|-|-|-|-|
+|PORTABLE|***|0|0|0|0|
+|AUTOMATIC|1|***|1|0|2|
+|SIZE|1|0|***|0|1|
+|COST|1|0|1|***|1|
+
+RANKINGS :
+1.AUTOMATIC
+2.SIZE
+3.COST
+4.PORTABLE
+
+
 
 
 **Problem Defination**
