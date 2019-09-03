@@ -17,3 +17,4 @@
 |The maximum cost of machine|About 50000|C|
 ||it should be user friendly|O|
 |It should be stationary or mobile|mobile|O|
+||It should give the final receipt that contains all the informations,like the quantity it unloaded or loaded|F|
