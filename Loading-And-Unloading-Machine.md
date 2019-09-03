@@ -31,7 +31,9 @@ layered manufacturing.
 ### The existing solutions for the problems
 **1.A loading dock:** A loading dock is a recessed bay in a freight terminal or warehouse that allows for safe efficient loading and unloading of trucks .If product is moving in and out of a facility,there's a good chance it's happening by means of a loading dock.![](https://upload.wikimedia.org/wikipedia/commons/1/1f/Warehouse_Loading_Dock.JPG)
 
-**2.Yard ramp:** A yard ramp ,sometimes called mobile yard ramp or container ramp,is a movable metal ramp for loading and unloading of shopping containers and vehicle trailers,without the need for permanent docking bays
+**2.Yard ramp:** A yard ramp ,sometimes called mobile yard ramp or container ramp,is a movable metal ramp for loading and unloading of shopping containers and vehicle trailers,without the need for permanent docking bays.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8VQMYoSzwmt_c-cWb0556Y5km0_jhMQPfm2l6wlMMsPTOa78j)
 
 **3.ULTRA:Robotic truck loading and unloading:**Advanced automation reaches shipping docks It combines a robotic arm, custom end of arm tool,vision system and articulating conveyors to quickly handle cases inside shipping truck.This eliminates the need for a person to work inside a dark,cramped trailer,improving overall ergonomics and workplace safety
 
