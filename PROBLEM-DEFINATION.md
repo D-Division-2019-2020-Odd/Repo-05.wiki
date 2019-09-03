@@ -44,12 +44,25 @@
 
 
 **Identify constraints**
+
 1.Size of the machine
 2.Maximun weight that can lift
 3.Chargeable or directly from electricity or battery
 4.Cost of the machine
 
 **Problem defination version 1.2**
+
+
+
+
+
+
+
+**1.3 Establish Functions**
+
+1.Recognising the materials
+2.Recognising the vehicles automatically
+3.Able to give signal
 
 
 
