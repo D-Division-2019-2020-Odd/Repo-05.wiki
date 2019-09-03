@@ -69,7 +69,7 @@ To see about working of Loading And Unloading machine visit [WORKING ](https://y
 Dock Loading & Unloading Solutions ICA improves your logistics and supply chain by streamlining loading and unloading. Whether it is automated dock loading, in-truck floor track systems or dispensing with forklift traffic, ICA has the expertise and experience. Using ICA’s skilled in-house manufacturing, testing and commissioning, an entire handling system can be fully integrated to provide a smooth and profitable logistics system.
 
 ICA solutions extend to a complete turnkey product or can simply complement your current dock loading and unloading operations.
-
+![EX](https://www.needpix.com/photo/download/1474141/aircraft-airplane-airport-bag-baggage-belt-cargo-conveyor-handling)
 Border
 
 Operational Advantages ICA has a long and diverse experience within the RORO docks and logistics area and have undertaken numerous projects covering a range of different products and requirements. Our knowledge allows us to better understand customer requirements as well as develop new or modified systems to meet specific handling challenges.
