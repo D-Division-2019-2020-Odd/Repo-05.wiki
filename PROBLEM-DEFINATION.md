@@ -23,26 +23,38 @@
 |02|Automatic|
 |03|State|
 
-PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
+**PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-|O|PORTABLE|AUTOMATIC|SIZE|COST|TOTAL|
-|-|-|-|-|-|-|
-|PORTABLE|***|0|0|0|0|
-|AUTOMATIC|1|***|1|0|2|
-|SIZE|1|0|***|0|1|
-|COST|1|0|1|***|1|
+|O|PORTABLE|AUTOMATIC|SIZE|TOTAL|
+|-|-|-|-|-|
+|PORTABLE|***|0|0|0|
+|AUTOMATIC|1|***|1|2|
+|SIZE|1|0|***|1|
 
-RANKINGS :
+**RANKINGS :**
 
 1.AUTOMATIC
 2.SIZE
 3.COST
-4.PORTABLE
+
+**Problem Defination version 1.1**
 
 
 
 
-**Problem Defination**
 
-one of the warehouses in your town likes to go foe autumation of loading and unloading goods. You have to design a machine that detects when a goods vehicle is parked and loads and unloads the goods as per the requirement.
-Machine size should be of the size 20cm,it is completely automatic,the machine itself should recognise the materials to be loaded and unloaded.It should be lift the weight about 15 to 20 grams,after the completion of the work the machine should be able to give the signals indicating that the process as been completed.The machine is moveable to cover the area of about 3ft. It should work by using the batteries.The machine cost should not exceed more than 4000.
+**Identify constraints**
+1.Size of the machine
+2.Maximun weight that can lift
+3.Chargeable or directly from electricity or battery
+4.Cost of the machine
+
+**Problem defination version 1.2**
+
+
+
+
+
+
+
+
