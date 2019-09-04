@@ -10,11 +10,14 @@
 |it should recognize the arrival of the vehicle automatically|Yes|F|
 |The maximum weight the machine can lift |15 to 20 gram|C|
 |After the completion,should it able to give the signal|Yes,it should give the signal|F|
-|How much distance the machine should cover|Around 3ft|O|
 |The maximum cost of machine|About 3500|C|
 |It should be stationary or mobile|mobile|O|
+|should the goods be safely unloaded and loaded|Yes|O|
+|How much efficiency it should have|70%|C|
+|what should the machine do|loading and unloading|F|
+|The kind of objects that lift|light weight|C|
+|Easy to operate|Yes|O|
 |
-
 
 1.1 IDENTIFYING CLIENTS OBJECTIVES:
 
@@ -61,9 +64,10 @@ One of the warehouses in your town likes to go for automation of loading and unl
 
 **1.3 Establish Functions**
 
-1.Recognizing the materials
-2.Recognizing the vehicles automatically
-3.Able to give signal
+1.Sense the materials
+2.Obstacle detection
+3.Indication
+4.Loading and unloading
 
 **Problem definition 1.3**
 
