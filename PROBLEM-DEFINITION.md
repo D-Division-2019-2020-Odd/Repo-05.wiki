@@ -21,16 +21,14 @@
  |-|-|
 |01|Portable|
 |02|Automatic|
-|03|The area that machine should cover|
 
- 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-|O|PORTABLE|AUTOMATIC|AREA COVERED|TOTAL|
-|-|-|-|-|-|
-|PORTABLE|***|0|0|0|
-|AUTOMATIC|1|***|1|2|
-|AREA COVERED|1|0|***|1|
+|O|PORTABLE|AUTOMATIC|
+|-|-|-|
+|PORTABLE|***|0
+|AUTOMATIC|1|***|
+
 
 **RANKINGS :**
 
