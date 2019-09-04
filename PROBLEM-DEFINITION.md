@@ -13,9 +13,8 @@
 |How much distance the machine should cover|Around 3ft|O|
 |The maximum cost of machine|About 3500|C|
 |It should be stationary or mobile|mobile|O|
-|should be it is easily handled|Yes|O|
-|should it be more efficient|Yes|O|
-|should it contain ventilation system|Yes|O|
+|
+
 
 1.1 IDENTIFYING CLIENTS OBJECTIVES:
 
@@ -23,8 +22,7 @@
  |-|-|
 |01|Portable|
 |02|Automatic|
-|03|Easy handling|
-|04|ventilation system|
+
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
