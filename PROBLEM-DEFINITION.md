@@ -14,7 +14,7 @@
 |Should it be chargeable or operated directly from electricity or battery|Operated from batteries|C|
 |The maximum cost of machine|About 3500|C|
 |It should be stationary or mobile|mobile|O|
-
+|
 1.1 IDENTIFYING CLIENTS OBJECTIVES:
 
 |Sl.no|Objectives|
