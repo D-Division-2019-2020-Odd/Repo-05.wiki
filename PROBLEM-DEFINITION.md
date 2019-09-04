@@ -28,7 +28,6 @@
 |02|Automatic|
 |03|Safety|
 |04|User friendly|
-|05|wireless|
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
