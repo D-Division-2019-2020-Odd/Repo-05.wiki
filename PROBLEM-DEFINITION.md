@@ -17,7 +17,8 @@
 |what should the machine do|loading and unloading|F|
 |The kind of objects that lift|light weight|C|
 |Easy to operate|Yes|O|
-|
+|should it be wireless|Yes|O|
+
 
 1.1 IDENTIFYING CLIENTS OBJECTIVES:
 
@@ -25,30 +26,29 @@
  |-|-|
 |01|Portable|
 |02|Automatic|
-
+|03|Safety|
+|04|User friendly|
+|05|wireless|
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-|O|PORTABLE|AUTOMATIC|Easy handling|ventilation system|TOTAL|
+|O|PORTABLE|AUTOMATIC|SAFETY|USER FRIENDLY|TOTAL|
 |-|-|-|-|-|-|
-|PORTABLE|***|0|1|0|1|
+|PORTABLE|***|0|0|0|1|
 |AUTOMATIC|1|***|1|1|3|
-|Easy handling|0|0|***|1|1|
-|Ventilation system|0|0|0|***|0|
+|SAFETY|1|0|***|1|2|
+|USER FRIENDLY|1|0|1|***|2|
 
 **RANKINGS :**
 
 1.AUTOMATIC
-2.Portable
-3.Easy handling
-4.ventilation system
-
+2.SAFETY
+3.USER FRIENDLY
+4.PORTABLE
 
 **Problem Definition version 1.1**
 
-one of the warehouses in your town likes to go for automation of loading and unloading of goods.You have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.The machine should be portable.The machine should be completely automatic.And the machine should be easily handled and should have ventilation system.
-
-
+one of the warehouses in your town likes to go for automation of loading and unloading of goods.You have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.The machine should be portable.The machine should be completely automatic.And the machine should be easily handled and should have safety measures.It should be wireless.
 
 
 **Identify constraints**
@@ -56,10 +56,12 @@ one of the warehouses in your town likes to go for automation of loading and unl
 1.Size of the machine-20 to 30cm
 2.Maximum weight that can lift-15 to 20 g
 3.Cost of the machine-not more than 3500
+4.light weighted objects must be lifted
+
 
 **Problem definition version 1.2**
 
-One of the warehouses in your town likes to go for automation of loading and unloading of goods.If you have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirements.And the machine should be easily handled and should have ventilation system.The size of the machine should not exceed more than 20 to 30cms .The machine should be able to lift the maximum weight of 15 to 20 grams.The machine must be operated using batteries.The cost of the machine should not be more than Rs.4000.
+One of the warehouses in your town likes to go for automation of loading and unloading of goods.If you have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirements.And the machine should be easily handled and should have safety measures.It should be wireless. .The size of the machine should not exceed more than 20 to 30cms .The machine should be able to lift the maximum weight of 15 to 20 grams.The machine must be operated using batteries.The cost of the machine should not be more than Rs.3500.it should lift light weighted objects.
 
 
 **1.3 Establish Functions**
@@ -71,7 +73,7 @@ One of the warehouses in your town likes to go for automation of loading and unl
 
 **Problem definition 1.3**
 
-One of the warehouses in your town likes to go for automation of loading and unloading of goods.you have to design a machine that detects a good vehicle is parked and then loads or unloads the goods as per the requirements.The machine should be portable.The machine should be completely automatic.And the machine should be easily handled and should have ventilation system.The size of the machine should not exceed more than 20 to 30cms.The machine should be able to lift the maximum weight of 15 to 20 grams.The machine must be operated using batteries.The cost of the machine should not be more than Rs.4000. The machine itself should recognize the materials to be loaded or unloaded.And also should be able to recognize the arrival of the vehicle automatically. 
+One of the warehouses in your town likes to go for automation of loading and unloading of goods.you have to design a machine that detects a good vehicle is parked and then loads or unloads the goods as per the requirements.The machine should be portable.The machine should be completely automatic.And the machine should be  easily handled and should have safety measures.It should be wireless.The size of the machine should not exceed more than 20 to 30cms.The machine should be able to lift the maximum weight of 15 to 20 grams.The machine must be operated using batteries.The cost of the machine should not be more than Rs.3500.it should lift light weighted objects. The machine itself should sense the materials to be loaded or unloaded.And also should be able to detect the arrival of the vehicle automatically.it should give a single after completion of loading and unloading the objects. 
 
 
 
