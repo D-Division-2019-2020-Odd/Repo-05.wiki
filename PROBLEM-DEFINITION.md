@@ -11,7 +11,6 @@
 |The maximum weight the machine can lift |15 to 20 gram|C|
 |After the completion,should it able to give the signal|Yes,it should give the signal|F|
 |How much distance the machine should cover|Around 3ft|O|
-|Should it be chargeable or operated directly from electricity or battery|Operated from batteries|C|
 |The maximum cost of machine|About 3500|C|
 |It should be stationary or mobile|mobile|O|
 |should be it is easily handled|Yes|O|
