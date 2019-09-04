@@ -36,7 +36,6 @@
 
 2.SIZE
 
-3.AREA COVERED
 
 **Problem Definition version 1.1**
 
