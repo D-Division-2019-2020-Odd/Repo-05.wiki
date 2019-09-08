@@ -8,6 +8,7 @@ LIST OF INPUTS AND OUTPUTS
 |Giving input to the system|Detect the input and do the needful work|
 
 Black Box model:
+
 ![BLACK BOX](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/Untitled.png)
 
 
