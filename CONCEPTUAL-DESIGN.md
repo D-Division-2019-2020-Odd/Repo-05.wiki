@@ -24,7 +24,16 @@ List of functions:
 
 5.Detect and analyse the inputs
 
-6.
+6.Should conclude the work by giving signal
+
+7.Should start working as soon as the goods are dispatched
+
+8.Should load maximum amount of loads
+
+8.Flexible and smooth working
+
+
+
  
 
 
