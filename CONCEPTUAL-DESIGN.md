@@ -11,7 +11,9 @@ Black Box model:
 ![BLACK BOX](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/Untitled.png)
 
 
+
 List of functions:
+
 1.Loading and unloading of goods
 2.Sustain the weight of the goods
 3.Ensure the safety of the goods
