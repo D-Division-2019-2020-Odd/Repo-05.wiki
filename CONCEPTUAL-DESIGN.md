@@ -8,3 +8,5 @@ LIST OF INPUTS AND OUTPUTS
 |Giving input to the system|Detect the input and do the needful work|
 
 Black Box model:
+
+
