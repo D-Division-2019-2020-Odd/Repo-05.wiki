@@ -13,6 +13,8 @@ Black Box model:
 
 
 
+
+
 List of functions:
 
 1.Loading and unloading of goods
