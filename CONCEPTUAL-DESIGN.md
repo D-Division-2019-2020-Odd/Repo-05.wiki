@@ -15,10 +15,15 @@ Black Box model:
 List of functions:
 
 1.Loading and unloading of goods
+
 2.Sustain the weight of the goods
+
 3.Ensure the safety of the goods
+
 4.Taking the inputs from the user and performing loading or unloading as per the need of the user
+
 5.Detect and analyse the inputs
+
 6.
  
 
