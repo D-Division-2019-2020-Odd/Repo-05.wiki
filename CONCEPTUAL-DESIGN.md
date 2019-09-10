@@ -18,6 +18,7 @@ Black Box model:
 
 
 
+
 List of functions:
 
 1.Loading and unloading of goods
@@ -46,8 +47,9 @@ List of functions:
 
 
 
+Function Tree:
 
-
+![Function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/qwe.png)
 
  
 
