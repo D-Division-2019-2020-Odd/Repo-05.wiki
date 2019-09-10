@@ -49,7 +49,7 @@ Function Tree:
 
 Glass box model:
 
-
+![Glass Box Model](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/asd.png)
 
 
 
