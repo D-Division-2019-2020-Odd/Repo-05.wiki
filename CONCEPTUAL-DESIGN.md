@@ -15,6 +15,9 @@ Black Box model:
 
 
 
+
+
+
 List of functions:
 
 1.Loading and unloading of goods
@@ -34,6 +37,10 @@ List of functions:
 8.Should load maximum amount of loads
 
 8.Flexible and smooth working
+
+
+![Function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/TY.png)
+
 
 
 
