@@ -51,7 +51,7 @@ Glass box model:
 
 
 
-![Function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/qwe.png)
+
 
  
 
