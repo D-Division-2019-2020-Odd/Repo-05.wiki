@@ -24,17 +24,15 @@ List of functions:
 
 2.Sustain the weight of the goods
 
-3.Ensure the safety of the goods
+3.Taking the inputs from the user and performing loading or unloading as per the need of the user
 
-4.Taking the inputs from the user and performing loading or unloading as per the need of the user
+4.Detect and analyse the inputs
 
-5.Detect and analyse the inputs
+5.Should conclude the work by giving signal
 
-6.Should conclude the work by giving signal
+6.Should start working as soon as the goods are dispatched
 
-7.Should start working as soon as the goods are dispatched
-
-8.Should load maximum amount of loads
+7.Should load maximum amount of loads
 
 8.Flexible and smooth working
 
