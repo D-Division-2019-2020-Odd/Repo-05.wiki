@@ -2,10 +2,9 @@ LIST OF INPUTS AND OUTPUTS
 
 |INPUTS|OUTPUTS|
 |--|--|
-|Electricity|mechanical work|
+|Electricity|movement of objects|
 |Giving loads|Performing loading or unloading task|
-|Feeding codes to system|Automatic working by the system|
-|Giving input to the system|Detect the input and do the needful work|
+|Giving options to user handle the system|Detect the input and do the needful work|
 
 Black Box model:
 
