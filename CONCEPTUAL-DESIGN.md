@@ -8,7 +8,7 @@ LIST OF INPUTS AND OUTPUTS
 
 Black Box model:
 
-![BLACK BOX](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/Untitled.png)
+![BB](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/ZXC.png)
 
 
 
