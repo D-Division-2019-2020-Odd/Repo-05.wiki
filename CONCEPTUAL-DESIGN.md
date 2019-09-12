@@ -7,6 +7,7 @@ LIST OF INPUTS AND OUTPUTS
 |Giving options to user handle the system|Detect the input and do the needful work|
 
 Black Box model:
+![W](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/ZXC.png?raw=true)
 
 
 
