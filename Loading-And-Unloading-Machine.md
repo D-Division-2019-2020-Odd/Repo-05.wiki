@@ -1,4 +1,6 @@
 # Engineering Exploration 
+![KLE](https://tse3.mm.bing.net/th?id=OIP.36uHCNEF5ynIpXgLqTMMbwAAAA&pid=Api&P=0&w=394&h=94)
+
 ## Loading And Unloading Machine
 ### Introduction
 The American Heritage Dictionary of the English Language defines a prototype as “an 
