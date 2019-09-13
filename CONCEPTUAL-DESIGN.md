@@ -2,9 +2,29 @@ LIST OF INPUTS AND OUTPUTS
 
 |INPUTS|OUTPUTS|
 |--|--|
-|Electricity|movement of objects|
+|Electricity|movement of goods|
 |Giving loads|Performing loading or unloading task|
 |Giving options to user handle the system|Detect the input and do the needful work|
+
+User action and system behaviour for input
+
+
+|user action|system behaviour|
+|--|--|
+|give inputs|detect input|
+|give objects|pick or move  the objects|
+|give loading command|performing loading|
+|give unloading command|perform unloading|
+
+User action and system behaviour for processing
+
+|user action|system behaviour|
+|--|--|
+|make switch on and off|start or stop working|
+|waits for conclusion of work|make user know that work is completed by light display|
+
+ 
+
 
 Black Box model:
 ![W](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/ZXC.png?raw=true)
