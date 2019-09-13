@@ -46,8 +46,6 @@ Function Tree:
 
 
 Glass box model:
-![mn](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/mnb.png?raw=true)
-
 
 
 
