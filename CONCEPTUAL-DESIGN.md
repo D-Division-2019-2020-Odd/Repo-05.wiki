@@ -38,7 +38,7 @@ List of functions:
 8.Flexible and smooth working
 
 Function Tree:
-![Function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/TY.png)
+![cc](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/tere.png?raw=true)
 
 
 
