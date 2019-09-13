@@ -65,6 +65,7 @@ Function Tree:
 
 
 Glass box model:
+![m](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/po.png?raw=true)
 
 
 
