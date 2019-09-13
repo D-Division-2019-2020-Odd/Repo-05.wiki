@@ -65,7 +65,7 @@ Function Tree:
 
 
 Glass box model:
-![vb](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/dilbar.png?raw=true)
+
 
 
 
