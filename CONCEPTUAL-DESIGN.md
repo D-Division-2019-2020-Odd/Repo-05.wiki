@@ -73,10 +73,10 @@ Glass box model:
 
 |sl.no|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 3|
 |--|--|--|--|--|--|
-|1|loading or unloading the objects|by holding objects|by using magnets|by vacuum| |
+|1|loading or unloading the objects|by holding objects|by using magnets|by vacuum|by convoy method |
 |2|movement of the machine|by using ball bearings|by using syringes|by using joints|by using motors|
 |3|detecting the objects(sensing)|inductive sensor|physical touch|magnetic sensor|proximity sensor|
-|4|indication of completion|syron|light|vibration|
+|4|indication of completion|syron|light|vibration|digital display|
 
 
 
