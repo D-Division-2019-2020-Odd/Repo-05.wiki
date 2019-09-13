@@ -47,6 +47,8 @@ Function Tree:
 
 Glass box model:
 
+![nm](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/mnb.png?raw=true)
+
 
 
 |sl.no|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 3|
