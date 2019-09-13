@@ -38,7 +38,7 @@ List of functions:
 8.Flexible and smooth working
 
 Function Tree:
-![cc](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/tere.png?raw=true)
+![Function tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-05/master/TY.png)
 
 
 
@@ -48,6 +48,13 @@ Function Tree:
 Glass box model:
 
 ![R](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/Untitled.png?raw=true)
+
+|sl.no|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 3|
+|--|--|--|--|--|--|
+|1|loading or unloading the objects|by holding objects|by using magnets|by vacuum| |
+|2|movement of the machine|by using ball bearings|by using syringes|by using joints|by using motors|
+|3|detecting the objects(sensing)|inductive sensor|physical touch|magnetic sensor|proximity sensor|
+|4|indication of completion|syron|light|vibration|
 
 
 
