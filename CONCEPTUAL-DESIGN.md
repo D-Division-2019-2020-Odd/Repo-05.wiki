@@ -23,7 +23,11 @@ User action and system behaviour for processing
 |make switch on and off|start or stop working|
 |waits for conclusion of work|make user know that work is completed by light display|
 
- 
+user action and system behaviour for output
+
+|user action|system behaviour|
+|--|--|
+|take the loaded or unloaded objject after the work is completed|give the loaded or unloaded object after the work is completed| 
 
 
 Black Box model:
