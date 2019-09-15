@@ -31,10 +31,7 @@ user action and system behaviour for output
 
 
 Black Box model:
-![W](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/ZXC.png?raw=true)
-
-
-
+![FR](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/RE.png?raw=true)
 
 
 
