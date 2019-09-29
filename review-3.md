@@ -1,8 +1,9 @@
 # DESIGNS
 **Design 1**
+![](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/New%20Doc%202019-09-29%2010.58.30_1.jpg?raw=true)
 
 
-
+**Design 2**
 
 
 
