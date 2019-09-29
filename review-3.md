@@ -10,7 +10,19 @@
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/New%20Doc%202019-09-29%2010.58.30_5.jpg?raw=true)
 
 **Below are the identified and prioritised objectives**
-1. 
+1. Automatic
+2. Safety
+3. User friendly
+4. portable
+
+Assign Weightage for the Objectives
+
+|Objectives|Weightage|
+|--|--|
+|Automatic|6|
+|Safety|5|
+|User friendly|3|
+|Portable|2|
 
 
 
