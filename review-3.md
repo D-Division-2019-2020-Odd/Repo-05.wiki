@@ -9,6 +9,19 @@
 **Design 3**
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/New%20Doc%202019-09-29%2010.58.30_5.jpg?raw=true)
 
+**Below are the identified and prioritised objectives**
+1. 
+
+
+
+
+
+
+
+
+
+
+
 MATERIALS REQUIRED:
 
 1.Acrylic sheets
