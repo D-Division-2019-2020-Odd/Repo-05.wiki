@@ -14,15 +14,55 @@
 2. Safety
 3. User friendly
 4. portable
+5.Cost
 
 Assign Weightage for the Objectives
 
 |Objectives|Weightage|
 |--|--|
-|Automatic|6|
-|Safety|5|
-|User friendly|3|
-|Portable|2|
+|Automatic|8|
+|Safety|6|
+|User friendly|4|
+|Portable|3|
+|Cost|2|
+
+## PUGH CHART
+
+|Objectives|Design idea 1|Design idea 2|Design idea 3|
+|--|--|--|--|
+|Automatic|+|++|Datum|
+|Safety|+|+|Datum|
+|User friendly|-|0|Datum|
+|Portable|0|0|Datum|
+|Cost|-|-|Datum|
+|+score|14|22|0|
+|-score|7|2|0|
+|Total|7|20|0|
+
+The best concept selected as Design idea 2
+
+**JUSTIFICATION**
+
+|Design idea No.|Objective|Score given|Justification|
+|--|--|--|--|
+| |Automatic|+|           |
+| |Safety|+|               |
+| 1 |User friendly|-|         |
+| |Portable|0|       |
+| |Cost|-|      |
+| |Automatic|++|           |
+| |Safety|+|               |
+| 2 |User friendly|0|         |
+| |Portable|0|       |
+| |Cost|-|      |
+| |Automatic|Datum|           |
+| |Safety|Datum|               |
+| 3 |User friendly|Datum|         |
+| |Portable|Datum|       |
+| |Cost|Datum|      |
+
+
+
 
 
 
