@@ -77,10 +77,18 @@ The best concept selected as Design idea 2
 
 | | |ARM PART|BASE PART|
 |--|--|--|--|
-|Goods holding part|Energy|0|0|
+|Goods holding part|Energy|1|0|
 | |Material|0|0|
 | |Data|1|1|
 | |Spatial| | |
+
+
+| | |Goods holding part|Base part|
+|Arm part|Energy|1|1|
+| |Material|0|0|
+| |Data|1|1|
+| |Spatial| | |
+
 
 
 
