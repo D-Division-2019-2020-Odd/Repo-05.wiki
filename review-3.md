@@ -90,6 +90,13 @@ The best concept selected as Design idea 2
 | |Data|1|1|
 | |Spatial| | |
 
+| | |Goods holding part|Arm part|
+|--|--|--|--|
+|Base part|Energy|0|1|
+| |Material|0|0|
+| |Data|0|1|
+| |Spatial| | |
+
 
 
 
