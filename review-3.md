@@ -64,6 +64,23 @@ The best concept selected as Design idea 2
 
 
 
+**SUBSYSTEM LISTS**
+
+
+1.Goods holding part
+2.Arm part
+3.Base part
+
+
+**SUBSYSTEM INTERACTION**
+
+
+| | |ARM PART|BASE PART|
+|--|--|--|--|
+|Goods holding part|Energy|0|0|
+| |Material|0|0|
+| |Data|1|1|
+| |Spatial| | |
 
 
 
