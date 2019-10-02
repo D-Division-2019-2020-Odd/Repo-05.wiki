@@ -45,18 +45,19 @@ The best concept selected as Design idea 2
 
 |Design idea No.|Objective|Score given|Justification|
 |--|--|--|--|
-| |Automatic|+|it is automative when compared to the other becausethere is obstacle sensing technology used and in other we have to control motor rotation           |
+| 1|Automatic|+|it is automative when compared to the other becausethere is obstacle sensing technology used and in other we have to control motor rotation           |
 | |Safety|+| it is more safer because there us a one step process where lifting takes place but in the other there is two step process where there may be problem of safety              |
-| 1 |User friendly|-| this is not user friendly because handling it is difficult when compared conveyer        |
+|  |User friendly|-| this is not user friendly because handling it is difficult when compared conveyer        |
 | |Portable|0| there is only movement of lift not the machine      |
 | |Cost|-|  cost is higher due to automatic obstacle sensing and lifting technology    |
-| |Automatic|
-| 2 |User friendly|0|         |
+| 2|Automatic|
+|  |User friendly|0|         |
 | |Portable|0|       |
 | |Cost|-|      |
-| |Automatic|Datum|           |
+| |safety| |     |
+| 3|Automatic|Datum|           |
 | |Safety|Datum|               |
-| 3 |User friendly|Datum|         |
+|  |User friendly|Datum|         |
 | |Portable|Datum|       |
 | |Cost|Datum|      |
 
