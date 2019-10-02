@@ -50,16 +50,16 @@ The best concept selected as Design idea 2
 |  |User friendly|-| this is not user friendly because handling it is difficult when compared conveyer        |
 | |Portable|0| there is only movement of lift not the machine      |
 | |Cost|-|  cost is higher due to automatic obstacle sensing and lifting technology    |
-| 2|Automatic|
-|  |User friendly|0|         |
-| |Portable|0|       |
-| |Cost|-|      |
-| |safety| |     |
-| 3|Automatic|Datum|           |
-| |Safety|Datum|               |
-|  |User friendly|Datum|         |
-| |Portable|Datum|       |
-| |Cost|Datum|      |
+| 2|Automatic|++| this is a more automative machine because the conveyer requires user inputs for rotating motors in different directions but here there automive system where the system is set to certain parameters or constraints for loading and unloading of goods           |
+|  |User friendly|0| this operating of system is not user friendly because handling of this systems and maintaining of this systems is difficult         |
+| |Portable|0|this are not moving systems as the conveyer belt       |
+| |Cost|-| cost of construction of these system is higher because there use of large number of servo motors and dc motor and also require various other components whose cost is higher when compared to the cost of the conveyer belt     |
+| |safety|+ | this is more safer becausethere is a one step process involved but in the conveyer the objects have to be lifted and then place it to the conveyer belt    |
+| 3|Automatic|Datum|
+| |Safety|Datum|
+|  |User friendly|Datum|
+| |Portable|Datum|
+| |Cost|Datum|
 
 
 
