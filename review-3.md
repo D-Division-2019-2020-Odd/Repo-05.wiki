@@ -128,4 +128,9 @@ MATERIALS REQUIRED:
 10.Thin metal sheets
 
 11.Plastic sheets
+
+GLASS BOX:
+
+
+![NM](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/edit3.png?raw=true)
  
