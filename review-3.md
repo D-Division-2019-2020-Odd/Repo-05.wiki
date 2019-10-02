@@ -55,11 +55,7 @@ The best concept selected as Design idea 2
 | |Portable|0|this are not moving systems as the conveyer belt       |
 | |Cost|-| cost of construction of these system is higher because there use of large number of servo motors and dc motor and also require various other components whose cost is higher when compared to the cost of the conveyer belt     |
 | |safety|+ | this is more safer becausethere is a one step process involved but in the conveyer the objects have to be lifted and then place it to the conveyer belt    |
-| 3|Automatic|Datum|
-| |Safety|Datum|
-|  |User friendly|Datum|
-| |Portable|Datum|
-| |Cost|Datum|
+
 
 
 
