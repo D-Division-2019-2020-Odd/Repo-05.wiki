@@ -78,7 +78,7 @@ The best concept selected as Design idea 2
 |Goods holding unit|Energy|1|0|
 | |Material|0|0|
 | |Data|1|1|
-| |Spatial| | |
+| |Spatial|1|0|
 
 
 | | |Goods holding unit|Base unit|
@@ -86,14 +86,14 @@ The best concept selected as Design idea 2
 |Arm unitt|Energy|1|1|
 | |Material|0|0|
 | |Data|1|1|
-| |Spatial| | |
+| |Spatial|1|1|
 
 | | |Goods holding unit|Arm unit|
 |--|--|--|--|
 |Base unit|Energy|0|1|
 | |Material|0|0|
 | |Data|0|1|
-| |Spatial| | |
+| |Spatial|0|1|
 
 
 
