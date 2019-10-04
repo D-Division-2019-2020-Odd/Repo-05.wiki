@@ -109,6 +109,12 @@ The best concept selected as Design idea 2
 | |Data|0|1|
 | |Spatial|0|1|
 
+*The electrical energy will be flowing from base unit to the arm unit.
+
+*The programmed data will be flowing from base unit to arm unit .
+
+*The base unit is connected to the arm unit by using and we are using servo motor.
+
 
 
 
