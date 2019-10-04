@@ -90,10 +90,17 @@ The best concept selected as Design idea 2
 
 | | |Goods holding unit|Base unit|
 |--|--|--|--|
-|Arm unitt|Energy|1|1|
+|Arm unit|Energy|1|1|
 | |Material|0|0|
 | |Data|1|1|
 | |Spatial|1|1|
+
+
+*As we are using batteries the electrical energy is going to flow from arm unit to goods holding unit and base unit to arm unit.
+
+*The programmed data will be flowing from arm unit to goods holding unit and base unit to arm unit.
+
+*The arm unit is connected to the goods holding unit by using    and the base unit is connected to the arm unit by using    and we will be using servo motors for the movement.
 
 | | |Goods holding unit|Arm unit|
 |--|--|--|--|
