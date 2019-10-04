@@ -63,32 +63,34 @@ The best concept selected as Design idea 2
 **SUBSYSTEM LISTS**
 
 
-1.Goods holding part
-2.Arm part
-3.Base part
+1.Goods holding unit
+
+2.Arm unit
+
+3.Base unit
 
 
 **SUBSYSTEM INTERACTION**
 
 
-| | |ARM PART|BASE PART|
+| | |ARM unit|BASE unit|
 |--|--|--|--|
-|Goods holding part|Energy|1|0|
+|Goods holding unit|Energy|1|0|
 | |Material|0|0|
 | |Data|1|1|
 | |Spatial| | |
 
 
-| | |Goods holding part|Base part|
+| | |Goods holding unit|Base unit|
 |--|--|--|--|
-|Arm part|Energy|1|1|
+|Arm unitt|Energy|1|1|
 | |Material|0|0|
 | |Data|1|1|
 | |Spatial| | |
 
-| | |Goods holding part|Arm part|
+| | |Goods holding unit|Arm unit|
 |--|--|--|--|
-|Base part|Energy|0|1|
+|Base unit|Energy|0|1|
 | |Material|0|0|
 | |Data|0|1|
 | |Spatial| | |
