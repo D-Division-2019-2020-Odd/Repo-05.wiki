@@ -73,7 +73,7 @@ The best concept selected as Design idea 2
 **SUBSYSTEM INTERACTION**
 
 
-| | |ARM unit|BASE unit|
+| | |Arm unit|Base unit|
 |--|--|--|--|
 |Goods holding unit|Energy|1|0|
 | |Material|0|0|
