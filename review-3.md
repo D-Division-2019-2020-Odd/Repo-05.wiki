@@ -151,7 +151,7 @@ MATERIALS REQUIRED:
 
 11.Plastic sheets
 
-GLASS BOX:
+GLASS BOX:![](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/Untitled.png?raw=true)
 
 
 
