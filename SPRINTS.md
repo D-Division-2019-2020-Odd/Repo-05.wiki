@@ -1,8 +1,8 @@
 # SPRINT 1
 
 
-# SUBSYSTEM NAME:
-BASE UNIT:
+## # SUBSYSTEM NAME:
+### BASE UNIT:
 
 
 FABRICATION PLAN:
@@ -22,6 +22,8 @@ FABRICATION PLAN:
 ![PARTS](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/IMG-
 20191206-WA0008.jpg?raw=true)
 
+# SPRINT 2:
+## ARM PART :
 
 ![PARTS](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/IMG-20191206-WA0006.jpg?raw=true)
 
