@@ -25,6 +25,7 @@ FABRICATION PLAN:
 # SPRINT 2:
 ## ARM PART :
 
+![SPRINT 2](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/IMG_20191206_123916.jpg?raw=true)
 
 
 
