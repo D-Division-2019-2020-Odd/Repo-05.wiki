@@ -18,7 +18,7 @@ FABRICATION PLAN:
 ![PARTS](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/IMG-20191206-WA0008.jpg?raw=true)
 
 
-
+![PARTS](https://github.com/D-Division-2019-2020-Odd/Repo-05/blob/master/IMG-20191111-WA0014.jpg?raw=true)
 
 
 
